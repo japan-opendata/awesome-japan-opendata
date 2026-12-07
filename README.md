@@ -103,13 +103,12 @@
     - [MADB Lab](https://mediag.bunka.go.jp/madb_lab/)
 - [オープンデータセット｜国立国会図書館-National Diet Library](https://www.ndl.go.jp/jp/dlib/standards/opendataset/index.html)
 - [ROIS-DS人文学オープンデータ共同利用センター (CODH)](http://codh.rois.ac.jp/)
-- [子供の学び応援サイト掲載コンテンツ情報](https://www.mext.go.jp/a_menu/ikusei/gakusyushien/mext_00975.html) (文部科学省) - [子供の学び応援サイト](https://www.mext.go.jp/a_menu/ikusei/gakusyushien/index_00001.htm) (現 [たのしくまなび隊](https://tanoshikumanabitai.mext.go.jp/)) に掲載している一部の学習コンテンツのメタデータ
 
 #### 環境・国土・地理
 
 ##### 全般
 
-- [環境データショーケース](https://data.env.go.jp/dataset) - 環境庁のオープンデータカタログ
+- [環境省オープンデータ](https://data.e-gov.go.jp/data/ja/organization/org_2000) (e-Govデータポータル)
 - [国土数値情報ダウンロードサービス](https://nlftp.mlit.go.jp/ksj/) (国土交通省)
 - [PLATEAU (プラトー)](https://www.mlit.go.jp/plateau/) - 国土交通省が主導する、日本全国の3D都市モデルの整備・オープンデータ化プロジェクト
 - [G空間情報センター](https://front.geospatial.jp/) (AIGID)
@@ -233,14 +232,14 @@
 
 #### 秋田県
 
-- [秋田県オープンデータカタログサイト](https://odcs.bodik.jp/050008/)
+- [秋田県オープンデータポータルサイト](https://opendata.pref.akita.lg.jp/)
 - [秋田県公共交通オープンデータ](https://www.akita-bus.or.jp/pages/42/) (秋田県バス協会)
 
 #### 山形県
 
 - [山形県オープンデータカタログ](https://www.pref.yamagata.jp/020051/kensei/shoukai/toukeijouhou/tokeijoho-opendate/opendata/index.html)
 - [山形県統計情報データベース](https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/tokeijohodb.html)
-- [山形県公共交通関連情報共有基盤](https://www.pref.yamagata.jp/020056/kurashi/kendo/kotsuseisaku/kokyokotsu.html)
+- [山形県公共交通関連情報共有基盤](https://www.pref.yamagata.jp/020057/kurashi/kendo/kotsuseisaku/kokyokotsu.html)
 
 #### 福島県
 
@@ -259,7 +258,7 @@
 #### 群馬県
 
 - [群馬県オープンデータサイト](https://www.pref.gunma.jp/page/16089.html)
-    - [群馬県内バス路線情報](https://gma.jcld.jp/gma_opendata/)
+    - [群馬県内バス路線情報リンク集（GTFS-JP）](https://www.pref.gunma.jp/page/198829.html)
 
 #### 埼玉県
 
@@ -268,8 +267,7 @@
 
 #### 千葉県
 
-- [千葉県オープンデータサイト](https://www.pref.chiba.lg.jp/gyoukaku/opendata/index.html)
-    - [千葉県のデータ活用サイト](https://www.pref.chiba.lg.jp/gyoukaku/opendata/datakatuyousite.html)
+- [千葉県オープンデータサイト](https://opendata.pref.chiba.lg.jp/)
 
 #### 東京都
 
@@ -296,8 +294,7 @@
 
 #### 富山県
 
-- [富山県オープンデータポータルサイト (TOYAMA OPEN DATA)](https://opendata.pref.toyama.jp/)
-    - [富山県バス情報データ](http://opendata.pref.toyama.jp/pages/gtfs_jp.htm)
+- [富山データ連携基盤](https://ckan-front.tdcp.pref.toyama.jp/)
 
 ##### 富山市
 
@@ -344,7 +341,7 @@
 
 ##### 裾野市
 
-- [裾野市のオープンデータ](https://www.city.susono.shizuoka.jp/shisei/9/1/3254.html)
+- [裾野市のオープンデータ](https://www.city.susono.shizuoka.jp/soshiki/12/1/torikumi/deta_utilization/19701.html)
 
 #### 愛知県
 
@@ -409,7 +406,7 @@
 #### 鳥取県
 
 - [鳥取県オープンデータポータルサイト (Open Data Tottori)](https://odp-pref-tottori.tori-info.co.jp/)
-    - **共同利用** [鳥取市](https://www.city.tottori.lg.jp/www/contents/1484885510512/index.html)
+    - **共同利用** [鳥取市](https://www.city.tottori.lg.jp/page/3245.html)
 
 #### 島根県
 
@@ -443,7 +440,6 @@
 #### 徳島県
 
 - [徳島県オープンデータポータルサイト (Our Open Data)](https://opendata.pref.tokushima.lg.jp/)
-    - [公式Twitter (@OurOpenData)](https://mobile.twitter.com/OurOpenData)
 - [徳島県警オープンデータ](https://www.police.pref.tokushima.jp/28opendata/index.html)
 
 #### 香川県
@@ -468,12 +464,12 @@
 
 #### 福岡県
 
-- [福岡県オープンデータ](https://www.open-governmentdata.org/fukuoka-pref/)
+- [福岡県オープンデータカタログサイト](https://odcs.bodik.jp/400009/)
 - [福岡都市圏オープンデータサイト](https://odcs.bodik.jp/fukuoka-toshiken/)
 
 ##### 福岡市
 
-- [福岡市オープンデータ](https://www.open-governmentdata.org/fukuoka-city/)
+- [福岡市オープンデータ](https://odcs.bodik.jp/401307/)
 
 #### 佐賀県
 
@@ -531,11 +527,11 @@
 
 - [DBpedia Japanese](https://ja.dbpedia.org/)
 - [OpenStreetMap Japan](https://openstreetmap.jp/)
-- [Wikidata](https://www.wikidata.org/wiki/Wikidata:%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8)
+- [Wikidata](https://www.wikidata.org/?uselang=ja)
 
 ### 企業・事業主
 
-- [日本中央バス](https://ncb.jp/route/GTFS.htm) (群馬県) - バス路線・ダイヤデータ
+- [日本中央バス](https://ncb.jp/rosen/gtfs/) (群馬県) - バス路線・ダイヤデータ
 - [JCCDB 日本建設費オープンデータベース 品目データ](https://github.com/ogasurfproject-jpg/japan-construction-cost-database/blob/main/README.ja.md) (The HORIZ音s株式会社) - メーカーWebサイトなどから独自に収集した建設・リフォーム工事資材の品目名・カテゴリ・単位のデータセット
 - [BrightKey 大学・インターナショナルスクール評価データセット 日本データ](https://brightkey.co/en/rankings/dataset#japan) (BrightKey) - 世界の大学・インターナショナルスクールを6項目で独立評価したデータセットのうち、日本の大学・インターナショナルスクールのデータ
 
@@ -555,10 +551,9 @@
 ### プラットフォーム
 
 - [BODIK ODCS](https://odcs.bodik.jp/) - [公益財団法人九州先端科学技術研究所](https://www.isit.or.jp/)が提供、CKAN/WordPressベース (無償)
-- [Open data stack](https://opendatastack.jp/) - [株式会社スタイルズ](https://www.stylez.co.jp/)が提供 (有償)、CKANベース
 - [オープンデータプラットフォーム (odp)](https://odp.jig.jp/) - [B Inc.](https://www.b-incorp.com/)が提供 (無償/有償)
 - [data eye](https://dataeye.jp/) -  一般社団法人データクレイドルが提供 (有償)
-- [LinkData](http://linkdata.org/) - [インフォ・ラウンジ株式会社](https://info-lounge.jp/)が提供
+- [LinkData](https://linkdata.org/) - [インフォ・ラウンジ株式会社](https://info-lounge.jp/)が提供
     - [CityData](https://citydata.jp/) - 地域資源の情報をオープンデータとして共有していくためのデータベースサイト
 
 ### ソフトウェア
@@ -571,7 +566,7 @@
 - [政策データダッシュボード（ベータ版）](https://www.digital.go.jp/resources/govdashboard/) (デジタル庁)
 - [RESAS 地域経済分析システム](https://resas.go.jp/#/13/13101) (内閣府・経済産業省)
 - [My City Forecast あなたのまちの未来予報](https://mycityforecast.net/) (東京大学生産技術研究所 空間情報科学研究センター 関本研究室)
-- [新型コロナウイルス感染症 (COVID-19) 各種データ ダッシュボード](https://corona.go.jp/dashboard/) (内閣官房新型コロナウイルス等感染症対策推進室)
+- [新型コロナウイルス感染症 (COVID-19) 過去の各種データ](https://warp.ndl.go.jp/web/20231221000000/corona.go.jp/dashboard) (内閣感染症危機管理統括庁) *アーカイブ
 - [オープンデータ活用事業](https://carereview.co.jp/opendata/) (株式会社ケアレビュー)
     - [病院情報局](https://hospia.jp/)
     - [医療介護情報局｜医療機関と介護施設の総合データベース](https://caremap.jp/)
@@ -591,13 +586,9 @@
 - [オープンデータ｜デジタル庁](https://www.digital.go.jp/resources/open_data/)
     - [推奨データセット](https://www.digital.go.jp/resources/data_dataset/) - 「オープンデータの公開とその利活用を促進することを目的とし、政府として公開を推奨するデータと、そのデータの作成にあたり準拠すべきルールやフォーマット等を取りまとめたものです」(内閣官房/デジタル庁)
 
-### 終了・休止中
-
-- [オープンデータ \| 政府CIOポータル](https://cio.go.jp/policy-opendata) - デジタル庁に移管
-
 ## 手引き・学習
 
-- [データサイエンス・スクール データサイエンス・オンライン講座](https://www.stat.go.jp/dss/online03.html) (総務省統計局)
+- [データサイエンス・スクール データサイエンス・オンライン講座](https://www.stat.go.jp/dss/online_index.html) (総務省統計局)
 - [オープンデータ取組ガイド](https://www.j-lis.go.jp/rdd/opendata/h26_opendataguide.html) (地方公共団体情報システム機構 (J-LIS))
 - [ICT地域活性化ポータル](https://www.soumu.go.jp/main_sosiki/joho_tsusin/top/local_support/ict/index.html) (総務省)
 - [オープンデータ・ハンドブック (Open Data Handbook)](https://opendatahandbook.org/guide/ja/) (Open Knowledge Foundation)
