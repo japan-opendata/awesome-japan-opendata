@@ -533,6 +533,7 @@
 - [日本中央バス](https://ncb.jp/rosen/gtfs/) (群馬県) - バス路線・ダイヤデータ
 - [JCCDB 日本建設費オープンデータベース 品目データ](https://github.com/ogasurfproject-jpg/japan-construction-cost-database/blob/main/README.ja.md) (The HORIZ音s株式会社) - メーカーWebサイトなどから独自に収集した建設・リフォーム工事資材の品目名・カテゴリ・単位のデータセット
 - [BrightKey 大学・インターナショナルスクール評価データセット 日本データ](https://brightkey.co/en/rankings/dataset#japan) (BrightKey) - 世界の大学・インターナショナルスクールを6項目で独立評価したデータセットのうち、日本の大学・インターナショナルスクールのデータ
+- [Japan Open Data Lab 公開データセット群](https://huggingface.co/japan-opendata) (Japan Open Data Lab) - 郵便番号ポリゴン11万件、PLATEAU建物ポリゴン約334万棟、ハザードポリゴンなど、公的統計を検品・整備した76件の公開データセット (CC BY 4.0中心)
 
 ### 大学
 
@@ -574,6 +575,7 @@
 - [LocalGov.jp](https://localgov.jp/) (個人運営) - J-Grantsなどを元データとした、中央省庁や全国市町村の補助金・助成金を統合検索できるポータル
 - [zurekei (ズレ計)](https://zurekei.org/) (個人運営) - 政府・公的機関の経済見通しと実績を、公表のたび記録・照合する計器サイト
 - [医療さがし](https://iryosagashi.online/) (個人運営) - 厚生労働省「医療情報ネット」のオープンデータを正規化し、市区町村・診療科・診療時間で検索できるようにした医療機関検索サイト。[医療アクセス圏外人口の推計](https://iryosagashi.online/stats/access/)や集計CSVデータも公開 ([GitHub](https://github.com/shiorisuimoku-netizen/iryosagashi-opendata))
+- [デタマチ 自治体スクリーナー](https://jpopendata.jp/screener/) (Japan Open Data Lab) - 公表統計で全1,741自治体を50指標で絞り込む道具。条件のURL共有つき
 
 ## サービス/API
 
