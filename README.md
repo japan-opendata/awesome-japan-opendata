@@ -533,6 +533,7 @@
 - [日本中央バス](https://ncb.jp/rosen/gtfs/) (群馬県) - バス路線・ダイヤデータ
 - [JCCDB 日本建設費オープンデータベース 品目データ](https://github.com/ogasurfproject-jpg/japan-construction-cost-database/blob/main/README.ja.md) (The HORIZ音s株式会社) - メーカーWebサイトなどから独自に収集した建設・リフォーム工事資材の品目名・カテゴリ・単位のデータセット
 - [BrightKey 大学・インターナショナルスクール評価データセット 日本データ](https://brightkey.co/en/rankings/dataset#japan) (BrightKey) - 世界の大学・インターナショナルスクールを6項目で独立評価したデータセットのうち、日本の大学・インターナショナルスクールのデータ
+- [日本主要プレイガイド・ライブ発券仕様オープンデータセット](https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/ja.html) (TIXVOY) - 日本の主要プレイガイド7社（イープラス・チケットぴあ・ローソンチケット・AnyPASS等）の電話番号認証・電子チケット分配・コンビニ発券仕様を整理したMITライセンスのオープンデータセット（[GitHub JSON/CSV](https://github.com/sparrowwwwwww/japan-concert-ticketing-guide)）
 
 ### 大学
 
