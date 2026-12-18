@@ -533,6 +533,7 @@
 - [日本中央バス](https://ncb.jp/rosen/gtfs/) (群馬県) - バス路線・ダイヤデータ
 - [JCCDB 日本建設費オープンデータベース 品目データ](https://github.com/ogasurfproject-jpg/japan-construction-cost-database/blob/main/README.ja.md) (The HORIZ音s株式会社) - メーカーWebサイトなどから独自に収集した建設・リフォーム工事資材の品目名・カテゴリ・単位のデータセット
 - [BrightKey 大学・インターナショナルスクール評価データセット 日本データ](https://brightkey.co/en/rankings/dataset#japan) (BrightKey) - 世界の大学・インターナショナルスクールを6項目で独立評価したデータセットのうち、日本の大学・インターナショナルスクールのデータ
+- [Tokyo Condo Explorer 無料サンプルデータ](https://github.com/japandigitalworks/tokyo-condo-explorer) (Japan Digital Works) - 国土交通省「不動産情報ライブラリ」の不動産取引価格情報を加工した、東京23区のマンション取引（2025年・1,000件）の無料サンプルデータと分析コード
 
 ### 大学
 
