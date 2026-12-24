@@ -574,6 +574,7 @@
 - [LocalGov.jp](https://localgov.jp/) (個人運営) - J-Grantsなどを元データとした、中央省庁や全国市町村の補助金・助成金を統合検索できるポータル
 - [zurekei (ズレ計)](https://zurekei.org/) (個人運営) - 政府・公的機関の経済見通しと実績を、公表のたび記録・照合する計器サイト
 - [医療さがし](https://iryosagashi.online/) (個人運営) - 厚生労働省「医療情報ネット」のオープンデータを正規化し、市区町村・診療科・診療時間で検索できるようにした医療機関検索サイト。[医療アクセス圏外人口の推計](https://iryosagashi.online/stats/access/)や集計CSVデータも公開 ([GitHub](https://github.com/shiorisuimoku-netizen/iryosagashi-opendata))
+- [HEAT Data](https://data.heatgpu.com/) (Heat株式会社) - 国税庁・国土交通省・環境省などのオープンデータを、会社・学校・駅・市区町村ごとのページにまとめた検索サイト。[全国1,741市区町村のごみの出し方](https://data.heatgpu.com/gomi/)（環境省「一般廃棄物処理事業実態調査」を加工）なども公開
 
 ## サービス/API
 
