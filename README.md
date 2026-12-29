@@ -79,7 +79,6 @@
     - [プラットフォーム](#プラットフォーム)
     - [ソフトウェア](#ソフトウェア)
 - [ダッシュボード/アプリケーション/ポータル](#ダッシュボードアプリケーションポータル)
-- [サービス/API](#サービスAPI)
 - [オープンデータの整備・政策](#オープンデータの整備政策)
 - [手引き・学習](#手引き学習)
 - [コンテスト・イベント](#コンテストイベント)
@@ -575,9 +574,7 @@
 - [zurekei (ズレ計)](https://zurekei.org/) (個人運営) - 政府・公的機関の経済見通しと実績を、公表のたび記録・照合する計器サイト
 - [医療さがし](https://iryosagashi.online/) (個人運営) - 厚生労働省「医療情報ネット」のオープンデータを正規化し、市区町村・診療科・診療時間で検索できるようにした医療機関検索サイト。[医療アクセス圏外人口の推計](https://iryosagashi.online/stats/access/)や集計CSVデータも公開 ([GitHub](https://github.com/shiorisuimoku-netizen/iryosagashi-opendata))
 
-## サービス/API
-
-- [Shirabe 住所正規化API](https://shirabe.dev/docs/address-normalize) (株式会社テックウェル) - デジタル庁が公開する[アドレス・ベース・レジストリ (ABR)](https://www.digital.go.jp/policies/base_registry_address)を元データとしたAIエージェント向けの住所正規化REST API
+<!-- ## サービス/API -->
 
 ## オープンデータの整備・政策
 
