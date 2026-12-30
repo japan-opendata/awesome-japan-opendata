@@ -574,6 +574,7 @@
 - [LocalGov.jp](https://localgov.jp/) (個人運営) - J-Grantsなどを元データとした、中央省庁や全国市町村の補助金・助成金を統合検索できるポータル
 - [zurekei (ズレ計)](https://zurekei.org/) (個人運営) - 政府・公的機関の経済見通しと実績を、公表のたび記録・照合する計器サイト
 - [医療さがし](https://iryosagashi.online/) (個人運営) - 厚生労働省「医療情報ネット」のオープンデータを正規化し、市区町村・診療科・診療時間で検索できるようにした医療機関検索サイト。[医療アクセス圏外人口の推計](https://iryosagashi.online/stats/access/)や集計CSVデータも公開 ([GitHub](https://github.com/shiorisuimoku-netizen/iryosagashi-opendata))
+- [お茶の生産量ランキング・統計（Prefectures Tea）](https://www.prefecturestea.com/ja/ocha-seisanryo-ranking) - 農林水産省「作物統計」の荒茶生産量・栽培面積や財務省貿易統計（粉末緑茶輸出）を都道府県別ランキングとグラフで可視化し、集計[CSVデータ](https://www.prefecturestea.com/data/japanese-tea-production.csv)・SVG/PDF図表もCC0で公開
 
 ## サービス/API
 
