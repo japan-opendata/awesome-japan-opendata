@@ -261,6 +261,7 @@
 #### 埼玉県
 
 - [埼玉県オープンデータ (Open Data Saitama)](https://opendata.pref.saitama.lg.jp/)
+- [埼玉県GIS](https://portal-pref-saitama.hub.arcgis.com/)
 - [犯罪オープンデータ](https://www.police.pref.saitama.lg.jp/c0011/kurashi/0pendata2019/opendate-2019.html) (埼玉県警察)
 
 #### 千葉県
