@@ -532,6 +532,7 @@
 - [日本中央バス](https://ncb.jp/rosen/gtfs/) (群馬県) - バス路線・ダイヤデータ
 - [JCCDB 日本建設費オープンデータベース 品目データ](https://github.com/ogasurfproject-jpg/japan-construction-cost-database/blob/main/README.ja.md) (The HORIZ音s株式会社) - メーカーWebサイトなどから独自に収集した建設・リフォーム工事資材の品目名・カテゴリ・単位のデータセット
 - [BrightKey 大学・インターナショナルスクール評価データセット 日本データ](https://brightkey.co/en/rankings/dataset#japan) (BrightKey) - 世界の大学・インターナショナルスクールを6項目で独立評価したデータセットのうち、日本の大学・インターナショナルスクールのデータ
+- [全国鉄道駅データ（jp-station-data）](https://github.com/takumi-dev/jp-station-data) (個人運営) - 国土交通省の国土数値情報「鉄道データ」を駅ごとに整理し、駅名・代表座標・事業者・乗り入れ路線をまとめたJSONデータ
 
 ### 大学
 
