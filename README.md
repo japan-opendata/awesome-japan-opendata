@@ -261,6 +261,7 @@
 #### 埼玉県
 
 - [埼玉県オープンデータ (Open Data Saitama)](https://opendata.pref.saitama.lg.jp/)
+- [埼玉県GIS](https://portal-pref-saitama.hub.arcgis.com/)
 - [犯罪オープンデータ](https://www.police.pref.saitama.lg.jp/c0011/kurashi/0pendata2019/opendate-2019.html) (埼玉県警察)
 
 #### 千葉県
@@ -615,4 +616,4 @@
 
 ---
 
-_Contributors_: [@ozekik](https://github.com/ozekik/), [@Rindrics](https://github.com/Rindrics), [@maekawa-mugi](https://github.com/maekawa-mugi), [@ajtgjmdjp](https://github.com/ajtgjmdjp), [@J-Miyamae](https://github.com/J-Miyamae), [@yoshiblog-space](https://github.com/yoshiblog-space), [@Shirabe-dev-sys](https://github.com/Shirabe-dev-sys), [@bunsato](https://github.com/bunsato), [@zurekei](https://github.com/zurekei), [@ogasurfproject-jpg](https://github.com/ogasurfproject-jpg), [@shiorisuimoku-netizen](https://github.com/shiorisuimoku-netizen), [@arthurb2l](https://github.com/arthurb2l)
+_Contributors_: [@ozekik](https://github.com/ozekik/), [@Rindrics](https://github.com/Rindrics), [@maekawa-mugi](https://github.com/maekawa-mugi), [@ajtgjmdjp](https://github.com/ajtgjmdjp), [@J-Miyamae](https://github.com/J-Miyamae), [@yoshiblog-space](https://github.com/yoshiblog-space), [@Shirabe-dev-sys](https://github.com/Shirabe-dev-sys), [@bunsato](https://github.com/bunsato), [@zurekei](https://github.com/zurekei), [@ogasurfproject-jpg](https://github.com/ogasurfproject-jpg), [@shiorisuimoku-netizen](https://github.com/shiorisuimoku-netizen), [@arthurb2l](https://github.com/arthurb2l), [@j9d3it](https://github.com/j9d3it)
